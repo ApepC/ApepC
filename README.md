@@ -24,7 +24,7 @@ infrastructure as code with Terraform and Bicep.
 | Project | What it is |
 |---|---|
 | [azure-sentinel-terraform](https://github.com/ApepC/azure-sentinel-terraform) | Terraform modules for a secured Azure environment: segmented network, storage, Key Vault, a Linux VM, and Log Analytics with Microsoft Sentinel |
-| [azure-sentinel](https://github.com/ApepC/azure-sentinel) | The same environment written in Bicep |
+| [azure-sentinel](https://github.com/ApepC/azure-sentinel) | The network, storage, Key Vault, Log Analytics and Linux VM written in Bicep, plus a Python script that audits the deployment |
 | [azure-ai-audit](https://github.com/ApepC/azure-ai-audit) | Python tool that checks a subscription's NSGs, storage, Key Vaults, VMs and tags for common misconfigurations, then uses Claude to write fix-it steps |
 | [landing-zone-example](https://github.com/ApepC/Landing-Zone-Example) | Hub-and-spoke landing zone in Terraform: peered networks, Bastion, Azure Policy and a monitoring alert |
 | [llm-ticket-classifier](https://github.com/ApepC/llm-ticket-classifier) | FastAPI service that uses Claude to sort IT support tickets by category, severity and team |
