@@ -1,9 +1,9 @@
 # Hi, I'm ApepC
 
 Azure Administrator (AZ-104) focused on Linux and cloud infrastructure. For three
-years I ran a 14-node, 60+ GPU Linux environment 24x7 on my own, handling
-provisioning, patching, monitoring and incident response. Now I build Azure
-infrastructure as code with Terraform and Bicep.
+years I ran a 24x7 Linux facility on my own, first a 14-node, 60+ GPU fleet and then
+an all-ASIC fleet, handling provisioning, patching, monitoring and incident response.
+Now I build Azure infrastructure as code with Terraform and Bicep.
 
 **Open to:** remote roles anywhere, especially cloud support and junior cloud
 
